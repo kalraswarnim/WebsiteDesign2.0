@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>
+    GPRK Technologies
+  </title>
+
+  <link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+  />
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="assets/css/global.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/navigation.css" />
+
+  <link
+    rel="stylesheet"
+    href="assets/css/home.css"
+  />
+
+  <link
+    rel="stylesheet"
+    href="assets/css/mobile.css"
+  />
+
+</head>
+
+<body>
+
+  <div id="site-header" data-in-pages="false">
+    <div class="mobile-overlay" aria-hidden="true"></div>
+    <header class="topbar topbar--enterprise" aria-label="Main navigation">
+      <div class="nav-container">
+        <a href="index.html" class="brand" aria-label="GPRK home">GPRK</a>
+        <nav class="desktop-nav" aria-label="Primary">
+          <div class="mega-wrapper" data-nav-dropdown>
+            <button class="nav-link-btn" type="button" aria-expanded="false" aria-haspopup="true">
+              What we do <span class="nav-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="mega-menu mega-menu--wide" role="menu">
+              <div class="mega-column">
+                <p class="menu-heading">Our products</p>
+                <a href="pages/professional-displays.html"><span class="menu-arrow" aria-hidden="true">›</span>Professional Displays</a>
+                <a href="pages/outdoor-video-walls.html"><span class="menu-arrow" aria-hidden="true">›</span>Outdoor Video Walls</a>
+                <a href="pages/indoor-video-walls.html"><span class="menu-arrow" aria-hidden="true">›</span>Indoor Video Walls</a>
+                <a href="pages/interactive-display.html"><span class="menu-arrow" aria-hidden="true">›</span>Interactive Display</a>
+              </div>
+              <div class="mega-column">
+                <p class="menu-heading">Our services</p>
+                <a href="pages/detail.html?slug=video-wall-solution"><span class="menu-arrow" aria-hidden="true">›</span>Video Wall Solution</a>
+                <a href="pages/detail.html?slug=video-conferencing"><span class="menu-arrow" aria-hidden="true">›</span>Video Conferencing</a>
+                <a href="pages/detail.html?slug=digital-signage-display"><span class="menu-arrow" aria-hidden="true">›</span>Digital Signage Display</a>
+                <a href="pages/detail.html?slug=large-format-displays"><span class="menu-arrow" aria-hidden="true">›</span>Large Format Displays</a>
+                <a href="pages/detail.html?slug=auditorium-av-solution"><span class="menu-arrow" aria-hidden="true">›</span>Auditorium AV Solution</a>
+              </div>
+            </div>
+          </div>
+          <div class="mega-wrapper" data-nav-dropdown>
+            <button class="nav-link-btn" type="button" aria-expanded="false" aria-haspopup="true">
+              Industries we serve <span class="nav-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="mega-menu mega-menu--compact" role="menu">
+              <div class="mega-column">
+                <a href="pages/industries.html"><span class="menu-arrow" aria-hidden="true">›</span>All Industries</a>
+                <a href="pages/detail.html?slug=corporate"><span class="menu-arrow" aria-hidden="true">›</span>Corporate</a>
+                <a href="pages/detail.html?slug=education"><span class="menu-arrow" aria-hidden="true">›</span>Education</a>
+                <a href="pages/detail.html?slug=retail"><span class="menu-arrow" aria-hidden="true">›</span>Retail</a>
+                <a href="pages/detail.html?slug=healthcare"><span class="menu-arrow" aria-hidden="true">›</span>Healthcare</a>
+                <a href="pages/detail.html?slug=hospitality"><span class="menu-arrow" aria-hidden="true">›</span>Hospitality</a>
+                <a href="pages/detail.html?slug=public-sector"><span class="menu-arrow" aria-hidden="true">›</span>Public Sector</a>
+              </div>
+            </div>
+          </div>
+          <div class="mega-wrapper" data-nav-dropdown>
+            <button class="nav-link-btn" type="button" aria-expanded="false" aria-haspopup="true">
+              About us <span class="nav-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="mega-menu mega-menu--compact" role="menu">
+              <div class="mega-column">
+                <a href="pages/about.html"><span class="menu-arrow" aria-hidden="true">›</span>About GPRK</a>
+                <a href="pages/detail.html?slug=company"><span class="menu-arrow" aria-hidden="true">›</span>Company</a>
+                <a href="pages/oem.html"><span class="menu-arrow" aria-hidden="true">›</span>OEM Solutions</a>
+                <a href="pages/detail.html?slug=partners"><span class="menu-arrow" aria-hidden="true">›</span>Partners</a>
+                <a href="pages/detail.html?slug=insights"><span class="menu-arrow" aria-hidden="true">›</span>Insights</a>
+                <a href="pages/contact.html"><span class="menu-arrow" aria-hidden="true">›</span>Contact</a>
+              </div>
+            </div>
+          </div>
+          <a class="nav-link-direct" href="pages/detail.html?slug=careers">Careers</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="search-button" type="button" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+              <path d="M20 20L16 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            Search
+          </button>
+          <div class="group-mark" aria-label="GPRK Technologies Pvt. Ltd.">
+            <span class="group-mark-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="group-mark-text">GPRK Technologies<br />Pvt. Ltd.</span>
+          </div>
+          <a class="contact-button" href="pages/contact.html">Contact</a>
+          <button class="mobile-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+          </button>
+        </div>
+      </div>
+      <div class="mobile-nav-drawer" id="mobile-nav" aria-hidden="true">
+        <div class="mobile-nav-head">
+          <a href="index.html" class="brand brand--mobile">GPRK</a>
+          <button class="mobile-close" type="button" aria-label="Close menu">✕</button>
+        </div>
+        <nav class="mobile-nav-body">
+          <div class="mobile-nav-group">
+            <button type="button" aria-expanded="false">What we do <span class="nav-chevron"></span></button>
+            <div class="mobile-nav-panel">
+              <p class="menu-heading">Our products</p>
+              <a href="pages/professional-displays.html"><span class="menu-arrow">›</span>Professional Displays</a>
+              <a href="pages/outdoor-video-walls.html"><span class="menu-arrow">›</span>Outdoor Video Walls</a>
+              <a href="pages/indoor-video-walls.html"><span class="menu-arrow">›</span>Indoor Video Walls</a>
+              <a href="pages/interactive-display.html"><span class="menu-arrow">›</span>Interactive Display</a>
+              <p class="menu-heading">Our services</p>
+              <a href="pages/detail.html?slug=video-wall-solution"><span class="menu-arrow">›</span>Video Wall Solution</a>
+              <a href="pages/detail.html?slug=video-conferencing"><span class="menu-arrow">›</span>Video Conferencing</a>
+              <a href="pages/detail.html?slug=digital-signage-display"><span class="menu-arrow">›</span>Digital Signage Display</a>
+            </div>
+          </div>
+          <div class="mobile-nav-group">
+            <button type="button" aria-expanded="false">Industries we serve <span class="nav-chevron"></span></button>
+            <div class="mobile-nav-panel">
+              <a href="pages/industries.html"><span class="menu-arrow">›</span>All Industries</a>
+              <a href="pages/detail.html?slug=corporate"><span class="menu-arrow">›</span>Corporate</a>
+              <a href="pages/detail.html?slug=education"><span class="menu-arrow">›</span>Education</a>
+            </div>
+          </div>
+          <div class="mobile-nav-group">
+            <button type="button" aria-expanded="false">About us <span class="nav-chevron"></span></button>
+            <div class="mobile-nav-panel">
+              <a href="pages/about.html"><span class="menu-arrow">›</span>About GPRK</a>
+              <a href="pages/oem.html"><span class="menu-arrow">›</span>OEM Solutions</a>
+            </div>
+          </div>
+          <a class="mobile-nav-link" href="pages/detail.html?slug=careers">Careers</a>
+          <a class="mobile-nav-link" href="pages/contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <main class="site-shell">
+
+    <section class="hero">
+
+      <div class="hero-container">
+
+        <div class="hero-content">
+
+          <p class="hero-label">
+            ENTERPRISE AV SOLUTIONS
+          </p>
+
+          <h1>
+            Enterprise AV
+            Experiences
+          </h1>
+
+          <p class="hero-text">
+
+            Delivering immersive LED display and AV
+            infrastructure solutions for airports,
+            enterprise workspaces, command centers,
+            museums and smart environments.
+
+          </p>
+
+          <div class="hero-buttons">
+
+            <a
+              href="pages/products.html"
+              class="primary-btn"
+            >
+              Explore Solutions
+            </a>
+
+            <a
+              href="pages/detail.html?slug=company"
+              class="secondary-btn"
+            >
+              View Projects
+            </a>
+
+          </div>
+
+        </div>
+
+        <div class="hero-image">
+
+          <img
+            src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1600&auto=format&fit=crop"
+            alt="Enterprise AV Infrastructure"
+          />
+
+        </div>
+
+      </div>
+
+    </section>
+    <section class="featured-installations">
+
+      <div class="section-header">
+
+        <p class="section-kicker">
+          FEATURED INSTALLATIONS
+        </p>
+
+        <h2>
+          Built for immersive
+          enterprise experiences.
+        </h2>
+
+      </div>
+
+      <!-- PROJECT 1 -->
+
+      <div class="installation-row">
+
+        <div class="installation-image">
+
+          <img
+            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop"
+            alt="Airport Installation"
+          />
+
+        </div>
+
+        <div class="installation-content">
+
+          <p class="installation-label">
+            AIRPORT INFRASTRUCTURE
+          </p>
+
+          <h3>
+            Smart passenger display systems
+            for modern transportation hubs.
+          </h3>
+
+          <p>
+
+            Large-scale LED display and information
+            systems engineered for high-traffic
+            environments requiring reliability,
+            clarity and operational efficiency.
+
+          </p>
+
+          <a href="#" class="text-link">
+            View Project →
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- PROJECT 2 -->
+
+      <div class="installation-row reverse">
+
+        <div class="installation-image">
+
+          <img
+            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1600&auto=format&fit=crop"
+            alt="Command Center"
+          />
+
+        </div>
+
+        <div class="installation-content">
+
+          <p class="installation-label">
+            COMMAND CENTERS
+          </p>
+
+          <h3>
+            Real-time operational
+            visualization environments.
+          </h3>
+
+          <p>
+
+            Mission-critical AV infrastructure
+            designed for monitoring, collaboration
+            and data-driven decision making.
+
+          </p>
+
+          <a href="#" class="text-link">
+            Explore Solution →
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+    <section class="solutions-section">
+
+      <div class="section-header centered">
+
+        <p class="section-kicker">
+          WHAT WE DELIVER
+        </p>
+
+        <h2>
+          Enterprise-grade AV
+          and display solutions.
+        </h2>
+
+      </div>
+
+      <div class="solutions-grid">
+
+        <a class="solution-card" href="pages/indoor-video-walls.html">
+
+          <div class="solution-image">
+
+            <img
+              src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=1400&auto=format&fit=crop"
+              alt="LED Video Walls"
+            />
+
+          </div>
+
+          <div class="solution-content">
+
+            <span>
+              01
+            </span>
+
+            <h3>
+              LED Video Walls
+            </h3>
+
+            <p>
+
+              High-impact display systems engineered
+              for enterprise, retail and public
+              infrastructure environments.
+
+            </p>
+
+          </div>
+
+        </a>
+
+        <a class="solution-card" href="pages/interactive-display.html">
+
+          <div class="solution-image">
+
+            <img
+              src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=1400&auto=format&fit=crop"
+              alt="Interactive Displays"
+            />
+
+          </div>
+
+          <div class="solution-content">
+
+            <span>
+              02
+            </span>
+
+            <h3>
+              Interactive Displays
+            </h3>
+
+            <p>
+
+              Smart collaborative systems designed
+              for education, boardrooms and hybrid
+              work environments.
+
+            </p>
+
+          </div>
+
+        </a>
+
+        <a class="solution-card" href="pages/oem.html">
+
+          <div class="solution-image">
+
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1400&auto=format&fit=crop"
+              alt="OEM Solutions"
+            />
+
+          </div>
+
+          <div class="solution-content">
+
+            <span>
+              03
+            </span>
+
+            <h3>
+              OEM Solutions
+            </h3>
+
+            <p>
+
+              End-to-end manufacturing partnerships
+              and scalable AV deployment solutions
+              for enterprise clients.
+
+            </p>
+
+          </div>
+
+        </a>
+
+      </div>
+
+    </section>
+    <section class="industries-section">
+
+      <div class="section-header">
+
+        <p class="section-kicker">
+          INDUSTRIES WE SERVE
+        </p>
+
+        <h2>
+          Designed for high-impact
+          enterprise environments.
+        </h2>
+
+      </div>
+
+      <div class="industries-grid">
+
+        <!-- AIRPORTS -->
+
+        <article class="industry-card large">
+
+          <img
+            src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=1600&auto=format&fit=crop"
+            alt="Airport Displays"
+          />
+
+          <div class="industry-overlay">
+
+            <p>
+              Airports
+            </p>
+
+            <h3>
+              Passenger display
+              and information systems.
+            </h3>
+
+          </div>
+
+        </article>
+
+        <!-- CORPORATE -->
+
+        <article class="industry-card">
+
+          <img
+            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1400&auto=format&fit=crop"
+            alt="Corporate AV"
+          />
+
+          <div class="industry-overlay">
+
+            <p>
+              Corporate
+            </p>
+
+            <h3>
+              Smart collaboration
+              environments.
+            </h3>
+
+          </div>
+
+        </article>
+
+        <!-- EDUCATION -->
+
+        <article class="industry-card">
+
+          <img
+            src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1400&auto=format&fit=crop"
+            alt="Education AV"
+          />
+
+          <div class="industry-overlay">
+
+            <p>
+              Education
+            </p>
+
+            <h3>
+              Interactive learning
+              experiences.
+            </h3>
+
+          </div>
+
+        </article>
+
+        <!-- HEALTHCARE -->
+
+        <article class="industry-card wide">
+
+          <img
+            src="https://images.unsplash.com/photo-1516549655169-df83a0774514?q=80&w=1600&auto=format&fit=crop"
+            alt="Healthcare AV"
+          />
+
+          <div class="industry-overlay">
+
+            <p>
+              Healthcare
+            </p>
+
+            <h3>
+              Reliable visualization
+              for critical operations.
+            </h3>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+    <section class="oem-section">
+
+      <div class="oem-container">
+
+        <!-- LEFT -->
+
+        <div class="oem-content">
+
+          <p class="section-kicker">
+            OEM & ENTERPRISE PARTNERSHIPS
+          </p>
+
+          <h2>
+            Built for scalable
+            deployment and long-term
+            collaboration.
+          </h2>
+
+          <p>
+
+            GPRK partners with enterprises,
+            institutions and system integrators
+            to deliver customized AV infrastructure,
+            LED display solutions and large-scale
+            deployment capabilities.
+
+          </p>
+
+          <div class="oem-points">
+
+            <div class="oem-point">
+
+              <span>01</span>
+
+              <div>
+
+                <h3>
+                  Manufacturing Support
+                </h3>
+
+                <p>
+                  Enterprise-ready production
+                  and deployment workflows.
+                </p>
+
+              </div>
+
+            </div>
+
+            <div class="oem-point">
+
+              <span>02</span>
+
+              <div>
+
+                <h3>
+                  Nationwide Deployment
+                </h3>
+
+                <p>
+                  Installation and support
+                  infrastructure across India.
+                </p>
+
+              </div>
+
+            </div>
+
+            <div class="oem-point">
+
+              <span>03</span>
+
+              <div>
+
+                <h3>
+                  Custom Integration
+                </h3>
+
+                <p>
+                  Tailored AV ecosystems
+                  for enterprise requirements.
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- RIGHT -->
+
+        <div class="oem-visual">
+
+          <img
+            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop"
+            alt="OEM Infrastructure"
+          />
+
+        </div>
+
+      </div>
+
+    </section>
+    <section class="stats-section">
+
+      <div class="stats-container">
+
+        <div class="stats-header">
+
+          <p class="section-kicker">
+            ENTERPRISE SCALE
+          </p>
+
+          <h2>
+            Trusted infrastructure
+            built for reliability.
+          </h2>
+
+        </div>
+
+        <div class="stats-grid">
+
+          <article class="stat-card">
+
+            <h3>
+              100+
+            </h3>
+
+            <p>
+              Enterprise installations
+              across India.
+            </p>
+
+          </article>
+
+          <article class="stat-card">
+
+            <h3>
+              20+
+            </h3>
+
+            <p>
+              Cities with active
+              deployment operations.
+            </p>
+
+          </article>
+
+          <article class="stat-card">
+
+            <h3>
+              24/7
+            </h3>
+
+            <p>
+              Technical support and
+              monitoring assistance.
+            </p>
+
+          </article>
+
+          <article class="stat-card">
+
+            <h3>
+              OEM
+            </h3>
+
+            <p>
+              Scalable manufacturing
+              and integration capabilities.
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+    <section class="cta-section">
+
+      <div class="cta-container">
+
+        <p class="section-kicker">
+          LET’S BUILD THE FUTURE OF VISUAL INFRASTRUCTURE
+        </p>
+
+        <h2>
+          Enterprise AV systems
+          designed for scale,
+          performance and impact.
+        </h2>
+
+        <div class="cta-buttons">
+
+          <a href="pages/contact.html" class="primary-btn">
+            Start a Project
+          </a>
+
+          <a href="pages/contact.html" class="secondary-btn">
+            Contact Our Team
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+    <div id="site-footer"></div>
+    <script src="site-footer.js"></script>
+
+  </main>
+
+  <script src="assets/js/script.js"></script>
+  <script>
+    document.getElementById("site-header")?.setAttribute("data-mounted", "true");
+  </script>
+
+</body>
+
+</html>
